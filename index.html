@@ -4,476 +4,1364 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#171713">
-<meta name="description" content="Suraj Furniture Exports — considered furniture design, manufacturing and B2B furniture supply from India.">
-<title>Suraj Furniture Exports | Crafted for Living</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
+<title>Anita Chauhan | Furniture Exports & Financial Consulting</title>
+
+<meta name="description" content="Anita Chauhan leads Suraj Furniture Exports, a furniture manufacturing and export business in Delhi, and financial consulting services in Kolkata, India.">
+
+<meta name="keywords" content="Suraj Furniture Exports, Furniture Manufacturer Delhi, Furniture Export India, Financial Consulting Kolkata, Wealth Management, Investment Advisory, Anita Chauhan">
+
+<meta name="author" content="Anita Chauhan">
+
+<meta name="robots" content="index, follow">
+
+<meta name="theme-color" content="#101b25">
+
+<link rel="canonical" href="https://anitanewborn12-bot.github.io/Suraj-furniture-exports/">
 
 <style>
-:root{
-  --black:#171713;
-  --dark:#24231e;
-  --cream:#f4f0e8;
-  --ivory:#fbf9f4;
-  --brown:#755b43;
-  --gold:#b69a70;
-  --muted:#8b877e;
-  --line:rgba(35,33,28,.15);
-  --serif:"Italiana",Georgia,serif;
-  --sans:"DM Sans",Arial,sans-serif;
+
+:root {
+--navy: #101b25;
+--gold: #c6a66b;
+--cream: #f5f2eb;
+--white: #ffffff;
+--text: #333b43;
+--muted: #78818a;
+--dark: #17232d;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--ivory);color:var(--black);font-family:var(--sans);line-height:1.7}
-img{display:block;width:100%;height:100%;object-fit:cover}
-a{text-decoration:none;color:inherit}
-button,input,select,textarea{font:inherit}
-.wrap{width:min(1320px,90%);margin:auto}
-.eyebrow{font-size:9px;letter-spacing:.27em;text-transform:uppercase;color:var(--gold);font-weight:700}
-.btn{
- display:inline-flex;align-items:center;justify-content:center;
- padding:15px 25px;border:1px solid var(--gold);
- background:var(--gold);color:#191812;
- font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
- transition:.3s;
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
 }
-.btn:hover{background:transparent;color:var(--gold)}
-.btn-light{background:transparent;color:white;border-color:rgba(255,255,255,.55)}
-.btn-light:hover{background:white;color:var(--black)}
-.announcement{background:var(--black);color:#d9d2c6;text-align:center;padding:8px 12px;font-size:9px;letter-spacing:.19em;text-transform:uppercase}
-header{position:sticky;top:0;z-index:50;background:rgba(251,249,244,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
-.nav{height:86px;display:flex;align-items:center;justify-content:space-between;gap:25px}
-.logo{font-family:var(--serif);font-size:25px;letter-spacing:.07em;line-height:1}
-.logo span{display:block;margin-top:7px;text-align:center;font-family:var(--sans);font-size:8px;letter-spacing:.48em;color:var(--brown)}
-.navlinks{display:flex;align-items:center;gap:24px;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
-.navlinks a{transition:.2s}
-.navlinks a:hover{color:var(--brown)}
-.menu{display:none;border:0;background:none;font-size:26px;cursor:pointer}
-.hero{position:relative;min-height:690px;background:var(--black);color:white;overflow:hidden;display:flex;align-items:center}
-.hero-image{position:absolute;inset:0}
-.hero-image img{object-position:center 55%;opacity:.76}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,15,12,.84),rgba(15,15,12,.28) 75%,rgba(15,15,12,.12))}
-.hero-content{position:relative;z-index:2;padding:110px 0;max-width:750px}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(58px,8vw,105px);line-height:.99;letter-spacing:-.025em;margin:25px 0}
-.hero h1 em{color:#d0b58b;font-style:normal}
-.hero p{max-width:490px;color:#e0dbd1;font-size:13px;line-height:2}
-.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
-.hero-caption{position:absolute;z-index:2;right:5%;bottom:32px;color:#e6dfd3;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
-.intro-strip{background:var(--cream);padding:23px 0;border-bottom:1px solid var(--line)}
-.intro-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.intro-row span{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#6f695e}
-section{padding:105px 0}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}
-.section-head h2,.story h2,.export h2,.contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5vw,65px);line-height:1.08;margin:13px 0}
-.section-head p{max-width:400px;color:var(--muted);font-size:12px}
-.collections{background:var(--ivory)}
-.collection-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;gap:17px}
-.collection-card{position:relative;min-height:400px;overflow:hidden;background:#ddd5c8}
-.collection-card:first-child{grid-row:span 2;min-height:817px}
-.collection-card img{position:absolute;inset:0;transition:transform .8s}
-.collection-card:hover img{transform:scale(1.055)}
-.collection-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,15,12,.72),transparent 65%)}
-.collection-copy{position:absolute;z-index:2;left:25px;right:20px;bottom:25px;color:white}
-.collection-copy small{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#d4bd98}
-.collection-copy h3{font-family:var(--serif);font-size:30px;font-weight:400;margin:8px 0}
-.collection-copy a{font-size:9px;letter-spacing:.15em;text-transform:uppercase;border-bottom:1px solid #d4bd98;padding-bottom:5px}
-.story{background:var(--cream)}
-.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-.story-image{height:620px;position:relative}
-.story-image img{object-position:center}
-.story-image:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);pointer-events:none}
-.story-copy{padding:20px 0}
-.story h2{max-width:550px}
-.story-copy p{color:#716d64;font-size:13px;line-height:2}
-.story-signature{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);font-family:var(--serif);font-size:21px;color:var(--brown)}
-.statement{position:relative;min-height:520px;color:white;display:flex;align-items:center;background:var(--dark);overflow:hidden}
-.statement img{position:absolute;inset:0;opacity:.55}
-.statement:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,15,12,.75),rgba(15,15,12,.1))}
-.statement-content{position:relative;z-index:2;max-width:700px}
-.statement h2{font-family:var(--serif);font-size:clamp(45px,6vw,76px);font-weight:400;line-height:1.04;margin:17px 0}
-.statement p{max-width:500px;color:#e4ded2;font-size:13px}
-.philosophy{background:var(--ivory)}
-.philosophy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}
-.philosophy-item{padding-top:20px;border-top:1px solid var(--gold)}
-.philosophy-item .number{font-family:var(--serif);font-size:35px;color:var(--gold)}
-.philosophy-item h3{font-family:var(--serif);font-size:27px;font-weight:400;margin:10px 0}
-.philosophy-item p{font-size:12px;color:var(--muted)}
-.gallery{background:#e9e3d8}
-.gallery-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:15px}
-.gallery-image{height:340px;overflow:hidden}
-.gallery-image img{transition:transform .7s}
-.gallery-image:hover img{transform:scale(1.05)}
-.export{background:var(--black);color:white}
-.export-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center}
-.export h2{max-width:680px}
-.export-copy p{max-width:570px;color:#c2bdb2;font-size:13px;line-height:2}
-.export-list{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.export-item{padding:18px 0;border-top:1px solid #555044;font-size:11px;color:#ded7ca}
-.export-item span{display:block;font-family:var(--serif);font-size:23px;color:var(--gold);margin-bottom:5px}
-.leadership{background:var(--cream)}
-.leadership-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px;align-items:center}
-.leadership-photo{height:430px;background:#d7d0c4;overflow:hidden}
-.leadership-photo img{object-position:center 25%;width:100%;height:100%;object-fit:cover}
-.leadership h2{font-family:var(--serif);font-size:clamp(38px,4vw,55px);font-weight:400;line-height:1.1;margin:12px 0}
-.leadership p{font-size:13px;color:var(--muted);max-width:570px}
-.contact{background:var(--ivory)}
-.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
-.contact-intro p{font-size:13px;color:var(--muted)}
-.contact-detail{padding:15px 0;border-bottom:1px solid var(--line);font-size:12px}
-.contact-detail strong{display:block;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--brown);margin-bottom:5px}
-.contact-detail a{text-decoration:underline;text-decoration-color:var(--gold)}
-.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}
-.location{padding:17px;background:var(--cream);font-size:11px}
-.location h3{font-family:var(--serif);font-size:21px;font-weight:400;margin:0 0 7px}
-.location a{color:var(--brown)}
-form{background:var(--cream);padding:32px}
-.form-title{font-family:var(--serif);font-size:29px;margin:0 0 5px}
-.form-subtitle{font-size:11px;color:var(--muted);margin-bottom:25px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
-.field.full{grid-column:1/-1}
-label{display:block;font-size:9px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin-bottom:7px}
-input,select,textarea{width:100%;padding:13px;border:1px solid #d7d0c4;background:#fffefa;color:var(--black);font-size:12px}
-textarea{min-height:125px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:1px solid var(--gold)}
-.form-note{font-size:10px;color:var(--muted);margin:14px 0}
-footer{background:#11110e;color:#eee8dc;padding:40px 0}
-.footer-row{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
-.footer-logo{font-family:var(--serif);font-size:23px;letter-spacing:.08em}
-.footer-small{font-size:9px;color:#a8a295;letter-spacing:.08em}
-.footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:10px}
-.footer-links a:hover{color:var(--gold)}
-@media(max-width:950px){
- .navlinks{gap:13px;font-size:9px}
- .collection-grid{grid-template-columns:1fr 1fr}
- .collection-card:first-child{grid-row:auto;min-height:450px}
- .story-grid,.export-grid,.contact-grid{grid-template-columns:1fr;gap:45px}
- .story-image{height:450px;margin-right:18px}
- .leadership-grid{grid-template-columns:.8fr 1.2fr;gap:35px}
+
+html {
+scroll-behavior: smooth;
+scroll-padding-top: 80px;
 }
-@media(max-width:720px){
- .nav{height:74px}
- .menu{display:block}
- .navlinks{display:none;position:absolute;top:74px;left:0;right:0;background:var(--ivory);padding:22px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
- .navlinks.open{display:flex}
- .nav .btn{display:none}
- .hero{min-height:640px}
- .hero-content{padding:95px 0}
- .hero h1{font-size:65px}
- .hero-caption{font-size:8px}
- section{padding:75px 0}
- .section-head{display:block}
- .section-head p{margin-top:15px}
- .collection-grid{grid-template-columns:1fr 1fr}
- .collection-card,.collection-card:first-child{min-height:290px}
- .collection-card:first-child{grid-column:1/-1;min-height:430px}
- .philosophy-grid{grid-template-columns:1fr;gap:25px}
- .gallery-grid{grid-template-columns:1fr 1fr}
- .gallery-image:first-child{grid-column:1/-1}
- .leadership-grid{grid-template-columns:1fr}
- .leadership-photo{height:390px}
+
+body {
+font-family: "Segoe UI", Arial, sans-serif;
+background: var(--white);
+color: var(--text);
+line-height: 1.7;
 }
-@media(max-width:480px){
- .hero h1{font-size:53px}
- .hero{min-height:590px}
- .collection-grid{grid-template-columns:1fr}
- .collection-card:first-child{grid-column:auto}
- .collection-card,.collection-card:first-child{min-height:350px}
- .gallery-grid{grid-template-columns:1fr}
- .gallery-image,.gallery-image:first-child{grid-column:auto;height:260px}
- .location-grid,.form-grid,.export-list{grid-template-columns:1fr}
- .field.full{grid-column:auto}
- form{padding:22px}
- .footer-row{align-items:flex-start;flex-direction:column}
+
+a {
+text-decoration: none;
+color: inherit;
 }
+
+img {
+max-width: 100%;
+display: block;
+}
+
+.container {
+width: 90%;
+max-width: 1200px;
+margin: auto;
+}
+
+.section {
+padding: 90px 0;
+}
+
+.section-title {
+text-align: center;
+margin-bottom: 50px;
+}
+
+.section-title span {
+color: var(--gold);
+text-transform: uppercase;
+letter-spacing: 3px;
+font-size: 13px;
+font-weight: 600;
+}
+
+.section-title h2 {
+font-size: 36px;
+color: var(--navy);
+margin: 12px 0;
+font-weight: 600;
+}
+
+.section-title p {
+max-width: 700px;
+margin: auto;
+color: var(--muted);
+}
+
+/* NAVIGATION */
+
+header {
+background: var(--navy);
+color: white;
+position: sticky;
+top: 0;
+z-index: 1000;
+box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 17px 0;
+}
+
+.logo {
+font-size: 21px;
+font-weight: 700;
+letter-spacing: 1px;
+}
+
+.logo span {
+color: var(--gold);
+}
+
+.nav-links {
+display: flex;
+align-items: center;
+gap: 25px;
+list-style: none;
+}
+
+.nav-links a {
+font-size: 13px;
+color: #e1e4e6;
+transition: 0.3s;
+}
+
+.nav-links a:hover {
+color: var(--gold);
+}
+
+.menu-toggle {
+display: none;
+font-size: 27px;
+color: white;
+background: none;
+border: none;
+cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+background: linear-gradient(120deg, #101b25, #263b4b);
+color: white;
+padding: 115px 0 125px;
+position: relative;
+overflow: hidden;
+}
+
+.hero-content {
+max-width: 850px;
+}
+
+.hero-label {
+color: var(--gold);
+letter-spacing: 4px;
+font-size: 13px;
+text-transform: uppercase;
+font-weight: 600;
+}
+
+.hero h1 {
+font-size: 58px;
+line-height: 1.2;
+margin: 25px 0;
+font-weight: 600;
+}
+
+.hero h1 span {
+color: var(--gold);
+}
+
+.hero p {
+font-size: 18px;
+color: #d1d8de;
+max-width: 720px;
+margin-bottom: 35px;
+}
+
+.buttons {
+display: flex;
+gap: 15px;
+flex-wrap: wrap;
+}
+
+.btn {
+display: inline-block;
+padding: 13px 28px;
+font-size: 14px;
+font-weight: 600;
+transition: 0.3s;
+}
+
+.btn-gold {
+background: var(--gold);
+color: var(--navy);
+}
+
+.btn-gold:hover {
+background: white;
+}
+
+.btn-outline {
+border: 1px solid #c6a66b;
+color: white;
+}
+
+.btn-outline:hover {
+background: var(--gold);
+color: var(--navy);
+}
+
+/* INTRO */
+
+.intro {
+background: var(--cream);
+}
+
+.intro-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 55px;
+align-items: center;
+}
+
+.intro-text h2 {
+font-size: 35px;
+color: var(--navy);
+margin-bottom: 20px;
+}
+
+.intro-text p {
+margin-bottom: 17px;
+color: #606971;
+}
+
+.intro-box {
+background: var(--navy);
+padding: 45px;
+color: white;
+border-left: 5px solid var(--gold);
+}
+
+.intro-box h3 {
+font-size: 25px;
+margin-bottom: 20px;
+color: var(--gold);
+}
+
+.intro-box p {
+color: #d5dce1;
+margin-bottom: 15px;
+}
+
+/* BUSINESS DIVISIONS */
+
+.business-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 30px;
+}
+
+.business-card {
+border: 1px solid #e3e4e5;
+padding: 42px;
+background: white;
+transition: 0.3s;
+}
+
+.business-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.business-number {
+font-size: 13px;
+letter-spacing: 3px;
+color: var(--gold);
+font-weight: 600;
+}
+
+.business-card h3 {
+font-size: 29px;
+color: var(--navy);
+margin: 17px 0;
+}
+
+.business-card p {
+color: var(--muted);
+margin-bottom: 22px;
+}
+
+.business-card ul {
+list-style: none;
+margin-bottom: 30px;
+}
+
+.business-card li {
+padding: 8px 0;
+border-bottom: 1px solid #eee;
+font-size: 14px;
+}
+
+.business-card li::before {
+content: "✓ ";
+color: var(--gold);
+font-weight: bold;
+}
+
+.card-link {
+color: var(--navy);
+font-weight: 600;
+border-bottom: 1px solid var(--gold);
+padding-bottom: 4px;
+}
+
+/* FURNITURE */
+
+.furniture {
+background: var(--cream);
+}
+
+.furniture-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.furniture-card {
+background: white;
+padding: 30px;
+border-bottom: 3px solid var(--gold);
+}
+
+.furniture-card h3 {
+font-size: 22px;
+color: var(--navy);
+margin-bottom: 12px;
+}
+
+.furniture-card p {
+font-size: 14px;
+color: var(--muted);
+}
+
+.furniture-card .category {
+color: var(--gold);
+font-size: 12px;
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+
+/* FINANCIAL SERVICES */
+
+.finance-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 25px;
+}
+
+.finance-card {
+padding: 32px;
+background: var(--navy);
+color: white;
+border-left: 3px solid var(--gold);
+}
+
+.finance-card h3 {
+font-size: 22px;
+margin-bottom: 15px;
+color: var(--gold);
+}
+
+.finance-card p {
+font-size: 14px;
+color: #d1d8de;
+}
+
+/* PROCESS */
+
+.process {
+background: var(--cream);
+}
+
+.process-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+}
+
+.process-card {
+background: white;
+padding: 30px 25px;
+}
+
+.process-card span {
+font-size: 28px;
+color: var(--gold);
+font-weight: 700;
+}
+
+.process-card h3 {
+color: var(--navy);
+margin: 12px 0;
+}
+
+.process-card p {
+font-size: 14px;
+color: var(--muted);
+}
+
+/* LEADERSHIP */
+
+.leadership-grid {
+display: grid;
+grid-template-columns: 1fr 1.3fr;
+gap: 55px;
+align-items: center;
+}
+
+.leader-photo {
+background: var(--cream);
+min-height: 350px;
+display: flex;
+align-items: center;
+justify-content: center;
+overflow: hidden;
+}
+
+.leader-photo img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+.photo-placeholder {
+text-align: center;
+color: var(--muted);
+padding: 40px;
+}
+
+.leadership-text h2 {
+font-size: 36px;
+color: var(--navy);
+margin: 10px 0;
+}
+
+.leadership-text .role {
+color: var(--gold);
+font-weight: 600;
+margin-bottom: 20px;
+}
+
+.leadership-text p {
+color: var(--muted);
+margin-bottom: 17px;
+}
+
+/* CONTACT */
+
+.contact {
+background: var(--navy);
+color: white;
+}
+
+.contact .section-title h2 {
+color: white;
+}
+
+.contact .section-title p {
+color: #c5cdd3;
+}
+
+.contact-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 40px;
+}
+
+.contact-info h3 {
+color: var(--gold);
+font-size: 25px;
+margin-bottom: 20px;
+}
+
+.contact-info p {
+margin-bottom: 15px;
+color: #d1d8de;
+}
+
+.contact-info a {
+color: var(--gold);
+}
+
+.contact-form {
+background: white;
+padding: 35px;
+}
+
+.contact-form h3 {
+color: var(--navy);
+margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+width: 100%;
+padding: 13px;
+margin-bottom: 15px;
+border: 1px solid #ddd;
+font-family: inherit;
+font-size: 14px;
+}
+
+.contact-form textarea {
+height: 120px;
+resize: vertical;
+}
+
+.contact-form button {
+width: 100%;
+border: none;
+cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+background: #0b131a;
+color: #c5cdd3;
+padding: 35px 0;
+text-align: center;
+font-size: 13px;
+}
+
+footer strong {
+color: var(--gold);
+}
+
+footer p {
+margin: 7px 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+.hero h1 {
+font-size: 44px;
+}
+
+.intro-grid,
+.business-grid,
+.leadership-grid,
+.contact-grid {
+grid-template-columns: 1fr;
+}
+
+.furniture-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.process-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+}
+
+@media (max-width: 650px) {
+
+.navbar {
+flex-wrap: wrap;
+}
+
+.menu-toggle {
+display: block;
+}
+
+.nav-links {
+display: none;
+flex-direction: column;
+width: 100%;
+padding: 20px 0;
+gap: 17px;
+align-items: flex-start;
+}
+
+.nav-links.active {
+display: flex;
+}
+
+.hero {
+padding: 75px 0;
+}
+
+.hero h1 {
+font-size: 36px;
+}
+
+.hero p {
+font-size: 16px;
+}
+
+.section {
+padding: 65px 0;
+}
+
+.section-title h2 {
+font-size: 29px;
+}
+
+.business-card {
+padding: 30px;
+}
+
+.furniture-grid,
+.finance-grid,
+.process-grid {
+grid-template-columns: 1fr;
+}
+
+.intro-box {
+padding: 30px;
+}
+
+}
+
 </style>
 </head>
 
 <body>
 
-<div class="announcement">Furniture manufacturing · Wholesale supply · International enquiries</div>
-
 <header>
- <div class="wrap nav">
-  <a class="logo" href="index.html">SURAJ FURNITURE<span>EXPORTS</span></a>
-  <nav class="navlinks" id="navlinks">
-   <a href="index.html">Home</a>
-   <a href="collections.html">Collections</a>
-   <a href="company.html">Our Company</a>
-   <a href="manufacturing.html">Manufacturing</a>
-   <a href="director.html">Leadership</a>
-   <a href="anita-chauhan.html">Anita Chauhan</a>
-   <a href="#contact">Contact</a>
-  </nav>
-  <a class="btn" href="#contact">Enquire With Us</a>
-  <button class="menu" id="menu" aria-label="Open menu">☰</button>
- </div>
-</header>
 
-<main>
+<div class="container navbar">
 
-<section class="hero" style="padding:0">
- <div class="hero-image">
-  <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2200&q=90" alt="Elegant luxury furniture interior">
- </div>
- <div class="hero-overlay"></div>
- <div class="wrap hero-content">
-  <div class="eyebrow">An Indian furniture manufacturing house</div>
-  <h1>Furniture<br>with a sense<br>of <em>timelessness</em></h1>
-  <p>Thoughtfully considered furniture for residential, commercial and trade spaces. Discover our approach to design, manufacturing and international B2B supply.</p>
-  <div class="hero-actions">
-   <a class="btn" href="collections.html">Explore Collections</a>
-   <a class="btn btn-light" href="#contact">Discuss Your Requirements</a>
-  </div>
- </div>
- <div class="hero-caption">Suraj Furniture Exports · India</div>
-</section>
+<a href="#home" class="logo">
+ANITA <span>CHAUHAN</span>
+</a>
 
-<div class="intro-strip">
- <div class="wrap intro-row">
-  <span>Considered design</span>
-  <span>Furniture manufacturing</span>
-  <span>Custom requirements</span>
-  <span>Wholesale & export enquiries</span>
- </div>
+<button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">
+☰
+</button>
+
+<ul class="nav-links" id="navLinks">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#business">Businesses</a></li>
+<li><a href="#furniture">Furniture</a></li>
+<li><a href="#finance">Financial Consulting</a></li>
+<li><a href="#leadership">Leadership</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
 </div>
 
-<section class="collections">
- <div class="wrap">
-  <div class="section-head">
-   <div>
-    <div class="eyebrow">The collection</div>
-    <h2>Spaces, shaped<br>by furniture</h2>
-   </div>
-   <p>Explore our furniture categories and discuss the styles, materials, finishes and quantities suited to your business.</p>
-  </div>
+</header>
 
-  <div class="collection-grid">
-   <article class="collection-card">
-    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=90" alt="Luxury living room furniture" loading="lazy">
-    <div class="collection-copy"><small>01 / Living</small><h3>Living & Occasional</h3><a href="#contact" data-product="Living & Occasional">Enquire about this range →</a></div>
-   </article>
-   <article class="collection-card">
-    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Dining furniture interior" loading="lazy">
-    <div class="collection-copy"><small>02 / Dining</small><h3>Dining Furniture</h3><a href="#contact" data-product="Dining Furniture">Enquire →</a></div>
-   </article>
-   <article class="collection-card">
-    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85" alt="Bedroom furniture" loading="lazy">
-    <div class="collection-copy"><small>03 / Bedroom</small><h3>Bedroom & Storage</h3><a href="#contact" data-product="Bedroom & Storage">Enquire →</a></div>
-   </article>
-   <article class="collection-card">
-    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Modern office furniture" loading="lazy">
-    <div class="collection-copy"><small>04 / Workspace</small><h3>Office Furniture</h3><a href="#contact" data-product="Office Furniture">Enquire →</a></div>
-   </article>
-   <article class="collection-card">
-    <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1000&q=85" alt="Storage and sideboard furniture" loading="lazy">
-    <div class="collection-copy"><small>05 / Storage</small><h3>Cabinets & Sideboards</h3><a href="#contact" data-product="Cabinets & Sideboards">Enquire →</a></div>
-   </article>
-  </div>
- </div>
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="container hero-content">
+
+<div class="hero-label">
+Business Leadership | Manufacturing | Financial Consulting
+</div>
+
+<h1>
+Building Business Relationships<br>
+Creating <span>Long-Term Value</span>
+</h1>
+
+<p>
+Welcome to the business portfolio of Anita Chauhan.
+Bringing together furniture manufacturing and exports through
+Suraj Furniture Exports, alongside financial consulting and
+wealth management services in India.
+</p>
+
+<div class="buttons">
+
+<a href="#business" class="btn btn-gold">
+Explore Our Businesses
+</a>
+
+<a href="#contact" class="btn btn-outline">
+Business Enquiries
+</a>
+
+</div>
+
+</div>
+
 </section>
 
-<section class="story">
- <div class="wrap story-grid">
-  <div class="story-image">
-   <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=90" alt="Warm contemporary furniture and interior" loading="lazy">
-  </div>
-  <div class="story-copy">
-   <div class="eyebrow">The Suraj approach</div>
-   <h2>Made with purpose<br>and an eye for detail</h2>
-   <p>At Suraj Furniture Exports, we believe furniture should bring together thoughtful design, practical function and careful execution.</p>
-   <p>Our work is centred on understanding buyer requirements, discussing suitable specifications and coordinating the process from product development to supply.</p>
-   <p>We welcome conversations with wholesalers, retailers, importers, designers and businesses looking for a furniture sourcing partner.</p>
-   <div class="story-signature">Suraj Furniture Exports</div>
-   <p><a class="btn" href="company.html">Discover Our Company</a></p>
-  </div>
- </div>
+<!-- ABOUT -->
+
+<section class="section intro" id="about">
+
+<div class="container intro-grid">
+
+<div class="intro-text">
+
+<div class="section-title" style="text-align:left;margin-bottom:25px;">
+
+<span>About Anita Chauhan</span>
+
+<h2>Entrepreneurship With a Focus on Long-Term Growth</h2>
+
+</div>
+
+<p>
+Anita Chauhan is an entrepreneur and business professional
+working across furniture manufacturing, exports and financial
+consulting.
+</p>
+
+<p>
+Her business approach is built around professional relationships,
+operational discipline, responsible financial decision-making
+and sustainable business development.
+</p>
+
+<p>
+With business operations and client relationships across
+different markets, the focus remains on creating lasting value
+through quality, trust and consistency.
+</p>
+
+</div>
+
+<div class="intro-box">
+
+<h3>Our Business Philosophy</h3>
+
+<p>
+Quality in products, clarity in communication and consistency
+in business relationships.
+</p>
+
+<p>
+We believe sustainable growth comes from understanding client
+requirements, delivering dependable services and building
+relationships that last.
+</p>
+
+<p>
+Our focus is on long-term partnerships rather than short-term
+business opportunities.
+</p>
+
+</div>
+
+</div>
+
 </section>
 
-<section class="statement">
- <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2000&q=90" alt="Luxury interior with refined furniture" loading="lazy">
- <div class="wrap statement-content">
-  <div class="eyebrow">Design for everyday living</div>
-  <h2>Quiet details.<br>Lasting impressions.</h2>
-  <p>From the character of a material to the balance of a finished piece, every furniture requirement deserves thoughtful attention.</p>
-  <a class="btn btn-light" href="collections.html">View Furniture Collections</a>
- </div>
+<!-- BUSINESS DIVISIONS -->
+
+<section class="section" id="business">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>Business Portfolio</span>
+
+<h2>Two Business Divisions</h2>
+
+<p>
+Distinct business operations united by professional management,
+client relationships and a long-term growth philosophy.
+</p>
+
+</div>
+
+<div class="business-grid">
+
+<div class="business-card">
+
+<div class="business-number">01 / MANUFACTURING & EXPORTS</div>
+
+<h3>Suraj Furniture Exports</h3>
+
+<p>
+A Delhi-based furniture manufacturing and export business
+focused on wholesale supply, product development and
+international trade relationships.
+</p>
+
+<ul>
+
+<li>Furniture Manufacturing</li>
+<li>Residential & Commercial Furniture</li>
+<li>Dining and Bedroom Furniture</li>
+<li>Living and Occasional Furniture</li>
+<li>Bulk Wholesale Supply</li>
+<li>Export Coordination & Packaging</li>
+
+</ul>
+
+<a href="#furniture" class="card-link">
+Explore Furniture Business →
+</a>
+
+</div>
+
+<div class="business-card">
+
+<div class="business-number">02 / FINANCIAL SERVICES</div>
+
+<h3>Financial Consulting</h3>
+
+<p>
+Financial consulting and advisory services with a focus
+on financial planning, wealth management, investment
+guidance and insurance solutions.
+</p>
+
+<ul>
+
+<li>Financial Consulting</li>
+<li>Wealth Management</li>
+<li>Investment Advisory</li>
+<li>Financial Planning</li>
+<li>Insurance Broking</li>
+<li>Client Relationship Management</li>
+
+</ul>
+
+<a href="#finance" class="card-link">
+Explore Financial Services →
+</a>
+
+</div>
+
+</div>
+
+</div>
+
 </section>
 
-<section class="philosophy">
- <div class="wrap">
-  <div class="section-head">
-   <div><div class="eyebrow">How we work</div><h2>From conversation<br>to completion</h2></div>
-   <p>We focus on clear communication and coordinated planning at each stage of a furniture order.</p>
-  </div>
-  <div class="philosophy-grid">
-   <div class="philosophy-item"><div class="number">01</div><h3>Understand</h3><p>We begin by discussing your market, product requirements, intended use and estimated quantities.</p></div>
-   <div class="philosophy-item"><div class="number">02</div><h3>Specify</h3><p>We review dimensions, materials, finishes, samples and packaging expectations before confirming the order.</p></div>
-   <div class="philosophy-item"><div class="number">03</div><h3>Coordinate</h3><p>We align production planning, quality expectations and dispatch arrangements with the agreed order details.</p></div>
-  </div>
- </div>
+<!-- FURNITURE -->
+
+<section class="section furniture" id="furniture">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>Suraj Furniture Exports | Delhi, India</span>
+
+<h2>Furniture Manufacturing & Exports</h2>
+
+<p>
+Furniture solutions for wholesale buyers, retailers,
+commercial projects and international business partners.
+</p>
+
+</div>
+
+<div class="furniture-grid">
+
+<div class="furniture-card">
+
+<div class="category">Collection 01</div>
+
+<h3>Dining Furniture</h3>
+
+<p>
+Dining tables, dining chairs and coordinated dining
+furniture solutions for residential and commercial spaces.
+</p>
+
+</div>
+
+<div class="furniture-card">
+
+<div class="category">Collection 02</div>
+
+<h3>Bedroom Furniture</h3>
+
+<p>
+Bedroom furniture solutions with an emphasis on
+practical design, finishing and product quality.
+</p>
+
+</div>
+
+<div class="furniture-card">
+
+<div class="category">Collection 03</div>
+
+<h3>Living Furniture</h3>
+
+<p>
+Living room and occasional furniture designed to
+complement modern interiors and customer requirements.
+</p>
+
+</div>
+
+<div class="furniture-card">
+
+<div class="category">Collection 04</div>
+
+<h3>Storage Furniture</h3>
+
+<p>
+Storage and furniture solutions developed around
+functional requirements and efficient space utilization.
+</p>
+
+</div>
+
+<div class="furniture-card">
+
+<div class="category">Collection 05</div>
+
+<h3>Commercial Furniture</h3>
+
+<p>
+Furniture supply for business environments, projects
+and wholesale commercial requirements.
+</p>
+
+</div>
+
+<div class="furniture-card">
+
+<div class="category">Collection 06</div>
+
+<h3>Custom Furniture</h3>
+
+<p>
+Product specifications, finishes and furniture
+requirements coordinated according to client needs
+and manufacturing feasibility.
+</p>
+
+</div>
+
+</div>
+
+<div style="text-align:center;margin-top:45px;">
+
+<a href="#contact" class="btn btn-gold">
+Request a Wholesale Quote
+</a>
+
+</div>
+
+</div>
+
 </section>
 
-<section class="gallery">
- <div class="wrap">
-  <div class="section-head">
-   <div><div class="eyebrow">A world of interiors</div><h2>Inspired by spaces<br>and materials</h2></div>
-   <p>Illustrative furniture and interior photography representing the design direction of our brand.</p>
-  </div>
-  <div class="gallery-grid">
-   <div class="gallery-image"><img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=1200&q=85" alt="Elegant furniture interior" loading="lazy"></div>
-   <div class="gallery-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85" alt="Contemporary living space" loading="lazy"></div>
-   <div class="gallery-image"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=85" alt="Modern interior styling" loading="lazy"></div>
-  </div>
- </div>
+<!-- FINANCIAL CONSULTING -->
+
+<section class="section" id="finance">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>Financial Consulting | Kolkata, India</span>
+
+<h2>Financial Planning & Advisory Services</h2>
+
+<p>
+Supporting clients with financial planning, investment
+understanding, wealth management and insurance solutions
+through a professional and relationship-focused approach.
+</p>
+
+</div>
+
+<div class="finance-grid">
+
+<div class="finance-card">
+
+<h3>Wealth Management</h3>
+
+<p>
+Financial guidance focused on wealth planning,
+portfolio considerations, financial goals and
+long-term wealth management strategies.
+</p>
+
+</div>
+
+<div class="finance-card">
+
+<h3>Investment Advisory</h3>
+
+<p>
+Investment-related guidance, market understanding
+and financial decision support aligned with
+individual client objectives and risk considerations.
+</p>
+
+</div>
+
+<div class="finance-card">
+
+<h3>Financial Consulting</h3>
+
+<p>
+Consulting support for financial planning,
+business financial considerations and
+structured financial decision-making.
+</p>
+
+</div>
+
+<div class="finance-card">
+
+<h3>Insurance Broking</h3>
+
+<p>
+Insurance-related assistance and broking services
+to help clients understand coverage options
+and financial protection requirements.
+</p>
+
+</div>
+
+</div>
+
+<p style="text-align:center;color:#78818a;font-size:12px;margin-top:30px;">
+Financial products and investment decisions involve risks.
+Services are subject to applicable regulatory requirements
+and the scope of the relevant engagement.
+</p>
+
+</div>
+
 </section>
 
-<section class="export">
- <div class="wrap export-grid">
-  <div class="export-copy">
-   <div class="eyebrow">For trade & international buyers</div>
-   <h2>Let's create the right furniture range for your market</h2>
-   <p>We welcome enquiries from wholesalers, retailers, importers, architects, designers and commercial buyers. Share your product interests, destination market and expected quantities to begin a conversation.</p>
-   <a class="btn" href="#contact">Start a Business Enquiry</a>
-  </div>
-  <div class="export-list">
-   <div class="export-item"><span>01</span>Wholesale and bulk supply</div>
-   <div class="export-item"><span>02</span>Custom furniture requirements</div>
-   <div class="export-item"><span>03</span>Retail and importer enquiries</div>
-   <div class="export-item"><span>04</span>Commercial furniture projects</div>
-  </div>
- </div>
+<!-- PROCESS -->
+
+<section class="section process">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>Our Approach</span>
+
+<h2>How We Work</h2>
+
+<p>
+A structured approach to understanding requirements,
+coordinating execution and building dependable relationships.
+</p>
+
+</div>
+
+<div class="process-grid">
+
+<div class="process-card">
+
+<span>01</span>
+
+<h3>Understand</h3>
+
+<p>
+Understand client requirements, business objectives
+and expectations before moving forward.
+</p>
+
+</div>
+
+<div class="process-card">
+
+<span>02</span>
+
+<h3>Specify</h3>
+
+<p>
+Define product specifications, service scope,
+commercial terms and relevant requirements.
+</p>
+
+</div>
+
+<div class="process-card">
+
+<span>03</span>
+
+<h3>Execute</h3>
+
+<p>
+Coordinate manufacturing, service delivery,
+quality checks and operational responsibilities.
+</p>
+
+</div>
+
+<div class="process-card">
+
+<span>04</span>
+
+<h3>Build Relationships</h3>
+
+<p>
+Maintain communication, support client needs
+and focus on long-term business partnerships.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
 </section>
 
 <!-- LEADERSHIP -->
-<section class="leadership">
- <div class="wrap leadership-grid">
-  <div class="leadership-photo">
-   <img src="anita-chauhan.png" alt="Anita Chauhan, Director of Suraj Furniture Exports" loading="lazy">
-  </div>
-  <div>
-   <div class="eyebrow">Leadership</div>
-   <h2>Business built on relationships and responsibility</h2>
-   <p>Anita Chauhan leads the business with a focus on financial management, buyer relationships and the coordination of business operations.</p>
-   <p>Her approach brings together commercial understanding and a commitment to building meaningful, long-term business partnerships.</p>
-   <a class="btn" href="director.html">Meet Our Leadership</a>
-  </div>
- </div>
+
+<section class="section" id="leadership">
+
+<div class="container leadership-grid">
+
+<div class="leader-photo">
+
+<img src="anita-chauhan.png"
+alt="Anita Chauhan, entrepreneur and business professional"
+onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+
+<div class="photo-placeholder" style="display:none;">
+
+<h3>Anita Chauhan</h3>
+
+<p>
+Add your professional photograph as
+anita-chauhan.png in the GitHub repository.
+</p>
+
+</div>
+
+</div>
+
+<div class="leadership-text">
+
+<span style="color:#c6a66b;letter-spacing:3px;font-size:13px;">
+LEADERSHIP
+</span>
+
+<h2>Anita Chauhan</h2>
+
+<div class="role">
+Entrepreneur | Business Director
+</div>
+
+<p>
+Anita Chauhan is involved in business management,
+manufacturing and export operations, client relationships
+and financial consulting.
+</p>
+
+<p>
+Her professional focus includes business development,
+operational coordination, international trade and
+long-term client relationships.
+</p>
+
+<p>
+Through Suraj Furniture Exports and financial consulting
+activities, she continues to work towards sustainable
+business growth and professional service delivery.
+</p>
+
+<a href="#contact" class="btn btn-gold" style="margin-top:15px;">
+Connect for Business
+</a>
+
+</div>
+
+</div>
+
 </section>
 
-<section class="contact" id="contact">
- <div class="wrap contact-grid">
-  <div class="contact-intro">
-   <div class="eyebrow">Begin a conversation</div>
-   <h2>Let's discuss your requirements</h2>
-   <p>Tell us about your business and the furniture you are looking to source. We welcome wholesale, custom and international enquiries.</p>
+<!-- CONTACT -->
 
-   <div class="contact-detail"><strong>Business</strong>Suraj Furniture Exports</div>
-   <div class="contact-detail"><strong>Email</strong><a href="mailto:anitanewborn12@gmail.com">anitanewborn12@gmail.com</a></div>
-   <div class="contact-detail">
-    <strong>Locations</strong>
-    <div class="location-grid">
-     <div class="location"><h3>Delhi Office</h3><p>Tank Road, Karol Bagh<br>New Delhi 110005, India</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tank+Road+Karol+Bagh+New+Delhi">View map →</a></div>
-     <div class="location"><h3>Kolkata Location</h3><p>Kolkata<br>West Bengal, India</p><a target="_blank" rel="noopener" href="https://www.google.com/maps?q=22.572722,88.406917">View map →</a></div>
-    </div>
-   </div>
-   <div class="contact-detail"><strong>Enquiries</strong>Wholesale · B2B · Custom Furniture · International Supply</div>
-  </div>
+<section class="section contact" id="contact">
 
-  <form id="quoteForm">
-   <h3 class="form-title">Furniture enquiry</h3>
-   <p class="form-subtitle">Please share a few details about your requirements.</p>
-   <div class="form-grid">
-    <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Full name"></div>
-    <div class="field"><label for="companyName">Company</label><input id="companyName" name="company" placeholder="Company name"></div>
-    <div class="field"><label for="email">Business email *</label><input id="email" name="email" type="email" required placeholder="you@company.com"></div>
-    <div class="field"><label for="country">Country *</label><input id="country" name="country" required placeholder="Your country"></div>
-    <div class="field"><label for="product">Product interest *</label>
-     <select id="product" name="product" required>
-      <option value="">Choose a category</option>
-      <option>Living & Occasional</option>
-      <option>Dining Furniture</option>
-      <option>Bedroom & Storage</option>
-      <option>Office Furniture</option>
-      <option>Cabinets & Sideboards</option>
-      <option>Custom / Project Furniture</option>
-      <option>Multiple Categories</option>
-     </select>
-    </div>
-    <div class="field"><label for="quantity">Estimated quantity</label>
-     <select id="quantity" name="quantity">
-      <option value="">Choose quantity</option>
-      <option>Sample / prototype</option>
-      <option>1–25 pieces</option>
-      <option>26–100 pieces</option>
-      <option>101–500 pieces</option>
-      <option>500+ pieces</option>
-      <option>Not decided</option>
-     </select>
-    </div>
-    <div class="field full"><label for="message">Your requirements *</label><textarea id="message" name="message" required placeholder="Tell us about products, materials, finishes, quantities and timelines"></textarea></div>
-   </div>
-   <p class="form-note">Submitting opens your email application with the enquiry prepared. You will need to review and send the email.</p>
-   <button class="btn" type="submit">Prepare Enquiry Email →</button>
-   <p class="form-note" id="formStatus" aria-live="polite"></p>
-  </form>
- </div>
+<div class="container">
+
+<div class="section-title">
+
+<span>Get In Touch</span>
+
+<h2>Business & Partnership Enquiries</h2>
+
+<p>
+For wholesale furniture enquiries, export partnerships,
+financial consulting and professional business discussions.
+</p>
+
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+
+<h3>Contact Information</h3>
+
+<p>
+<strong>Furniture Manufacturing & Exports</strong><br>
+Suraj Furniture Exports<br>
+Tank Road, Karol Bagh<br>
+New Delhi 110005, India
+</p>
+
+<p>
+<strong>Financial Consulting</strong><br>
+Kolkata, West Bengal, India
+</p>
+
+<p>
+<strong>Email</strong><br>
+<a href="mailto:anitanewborn12@gmail.com">
+anitanewborn12@gmail.com
+</a>
+</p>
+
+<p>
+<strong>WhatsApp / Business Contact</strong><br>
+<a href="https://wa.me/917452914807" target="_blank" rel="noopener">
++91 74529 14807
+</a>
+</p>
+
+<p>
+<strong>Business Enquiries</strong><br>
+Furniture Wholesale | Exports | Financial Consulting
+</p>
+
+</div>
+
+<div class="contact-form">
+
+<h3>Send a Business Enquiry</h3>
+
+<form action="mailto:anitanewborn12@gmail.com"
+method="post"
+enctype="text/plain">
+
+<input type="text"
+name="Name"
+placeholder="Your Full Name"
+required>
+
+<input type="email"
+name="Email"
+placeholder="Your Email Address"
+required>
+
+<input type="text"
+name="Company"
+placeholder="Company Name">
+
+<select name="Business Enquiry" required>
+
+<option value="">Select Business Enquiry</option>
+
+<option>Furniture Manufacturing</option>
+<option>Furniture Wholesale</option>
+<option>Furniture Export</option>
+<option>Financial Consulting</option>
+<option>Wealth Management</option>
+<option>Investment Advisory</option>
+<option>Insurance Broking</option>
+<option>Business Partnership</option>
+<option>Other Enquiry</option>
+
+</select>
+
+<textarea name="Message"
+placeholder="Tell us about your requirements"
+required></textarea>
+
+<button type="submit" class="btn btn-gold">
+Submit Enquiry
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
 </section>
 
-</main>
+<!-- FOOTER -->
 
 <footer>
- <div class="wrap footer-row">
-  <div><div class="footer-logo">SURAJ FURNITURE EXPORTS</div><div class="footer-small">Furniture manufacturing · Wholesale · International enquiries</div></div>
-  <div class="footer-links">
-   <a href="index.html">Home</a>
-   <a href="collections.html">Collections</a>
-   <a href="company.html">Our Company</a>
-   <a href="manufacturing.html">Manufacturing</a>
-   <a href="#contact">Contact</a>
-  </div>
-  <div class="footer-small">© <span id="year"></span> Suraj Furniture Exports</div>
- </div>
+
+<div class="container">
+
+<p>
+<strong>ANITA CHAUHAN</strong>
+</p>
+
+<p>
+Suraj Furniture Exports | Financial Consulting
+</p>
+
+<p>
+Delhi, India | Kolkata, India
+</p>
+
+<p>
+© <span id="year"></span> Anita Chauhan
+All Rights Reserved
+</p>
+
+<p>
+Business Manufacturing | Furniture Exports | Financial Services
+</p>
+
+</div>
+
 </footer>
 
 <script>
-const menuButton=document.getElementById("menu");
-const nav=document.getElementById("navlinks");
 
-menuButton.addEventListener("click",()=>nav.classList.toggle("open"));
-nav.querySelectorAll("a").forEach(link=>{
- link.addEventListener("click",()=>nav.classList.remove("open"));
-});
-document.getElementById("year").textContent=new Date().getFullYear();
+function toggleMenu() {
 
-document.querySelectorAll("[data-product]").forEach(link=>{
- link.addEventListener("click",()=>{
-  const requested=link.dataset.product;
-  const select=document.getElementById("product");
-  const option=Array.from(select.options).find(o=>o.text.trim()===requested);
-  if(option)select.value=option.value;
- });
+document.getElementById("navLinks").classList.toggle("active");
+
+}
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+link.addEventListener("click", function() {
+
+document.getElementById("navLinks").classList.remove("active");
+
 });
 
-document.getElementById("quoteForm").addEventListener("submit",function(e){
- e.preventDefault();
- const d=new FormData(this);
- const subject=encodeURIComponent("Furniture enquiry — Suraj Furniture Exports");
- const body=encodeURIComponent(
-  "Furniture enquiry\n\n"+
-  "Name: "+d.get("name")+"\n"+
-  "Company: "+(d.get("company")||"Not provided")+"\n"+
-  "Email: "+d.get("email")+"\n"+
-  "Country: "+d.get("country")+"\n"+
-  "Product: "+d.get("product")+"\n"+
-  "Estimated quantity: "+(d.get("quantity")||"Not provided")+"\n\n"+
-  "Requirements:\n"+d.get("message")
- );
- document.getElementById("formStatus").textContent="Opening your email application. Please review and send your enquiry.";
- window.location.href="mailto:anitanewborn12@gmail.com?subject="+subject+"&body="+body;
 });
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
 </script>
 
 </body>
