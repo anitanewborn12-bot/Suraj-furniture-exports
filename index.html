@@ -5,28 +5,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Anita Chauhan | Luxury Business & Corporate Portfolio</title>
+<title>Anita Chauhan | Suraj Furniture Exports & Newborn Consulting</title>
 
 <meta name="description" content="Anita Chauhan, entrepreneur and business director. Suraj Furniture Exports, premium furniture manufacturing and international trade, and Newborn Consulting Private Limited, financial consulting and business advisory.">
 
-<meta name="theme-color" content="#151713">
-<meta name="robots" content="index,follow">
-
-<link rel="canonical" href="https://anitanewborn12-bot.github.io/Suraj-furniture-exports/">
-
+<meta name="theme-color" content="#17130f">
 <link rel="icon" href="SURAJ%20Furniture%20Exports%20Logo.png">
 
 <style>
-
 :root {
---black:#151713;
---dark:#20221d;
---gold:#c5a46b;
---gold2:#e0c99c;
---cream:#f5f1e8;
---white:#ffffff;
---gray:#85857d;
---border:#ded8cc;
+--black:#17130f;
+--dark:#211a13;
+--gold:#c49a4b;
+--goldlight:#e5c783;
+--cream:#f7f3eb;
+--white:#fff;
+--gray:#77736b;
+--border:#e1d8c9;
 }
 
 * {
@@ -41,8 +36,8 @@ scroll-behavior:smooth;
 
 body {
 font-family:"Segoe UI",Arial,sans-serif;
-background:var(--cream);
 color:var(--black);
+background:var(--cream);
 }
 
 a {
@@ -56,57 +51,63 @@ display:block;
 }
 
 .container {
-width:90%;
-max-width:1400px;
+width:92%;
+max-width:1450px;
 margin:auto;
 }
 
+section {
+scroll-margin-top:85px;
+}
+
 .section {
-padding:120px 0;
+padding:100px 0;
 }
 
 .label {
-font-size:10px;
-letter-spacing:4px;
-text-transform:uppercase;
 color:var(--gold);
+letter-spacing:4px;
+font-size:10px;
+text-transform:uppercase;
 font-weight:600;
 }
 
 .heading {
 font-family:Georgia,"Times New Roman",serif;
 font-weight:400;
-font-size:54px;
+font-size:52px;
 line-height:1.15;
 }
 
-.subtext {
-font-size:15px;
+.text {
+font-size:14px;
 line-height:1.9;
 color:var(--gray);
 }
 
 .btn {
 display:inline-block;
-padding:17px 32px;
+padding:16px 28px;
 font-size:10px;
-letter-spacing:2px;
+font-weight:600;
+letter-spacing:1.5px;
 text-transform:uppercase;
-transition:.35s;
+transition:.3s;
 }
 
 .btn-gold {
-background:var(--gold);
+background:var(--goldlight);
 color:var(--black);
+border:1px solid var(--gold);
 }
 
 .btn-gold:hover {
-background:var(--gold2);
+background:var(--gold);
 transform:translateY(-3px);
 }
 
 .btn-outline {
-border:1px solid rgba(255,255,255,.5);
+border:1px solid white;
 color:white;
 }
 
@@ -125,149 +126,156 @@ background:var(--gold);
 color:var(--black);
 }
 
-/* HEADER */
+/* NAVIGATION */
 
 header {
-background:var(--black);
+background:rgba(23,19,15,.98);
 position:sticky;
 top:0;
-z-index:1000;
-border-bottom:1px solid rgba(197,164,107,.25);
+z-index:999;
+border-bottom:1px solid rgba(196,154,75,.3);
 }
 
 .navbar {
-min-height:90px;
+min-height:85px;
 display:flex;
 align-items:center;
 justify-content:space-between;
-gap:30px;
+gap:20px;
 }
 
 .brand {
 display:flex;
 align-items:center;
-gap:15px;
+gap:12px;
 }
 
 .brand img {
+height:57px;
 width:auto;
-max-width:165px;
-height:60px;
+max-width:150px;
 object-fit:contain;
 }
 
-.brand-name {
+.brand-title {
 font-family:Georgia,"Times New Roman",serif;
-color:var(--gold);
-font-size:17px;
+font-size:20px;
+color:var(--goldlight);
 }
 
-.brand-name span {
+.brand-title span {
 display:block;
-font-family:"Segoe UI",Arial,sans-serif;
+font-family:Arial,sans-serif;
 font-size:9px;
 letter-spacing:2px;
-color:#c8c7be;
+color:#ddd4c3;
 margin-top:5px;
 }
 
 .nav {
 display:flex;
 align-items:center;
-gap:25px;
+gap:23px;
 }
 
 .nav a {
 font-size:10px;
-letter-spacing:1px;
-color:#e7e4dc;
+letter-spacing:.8px;
+color:white;
 transition:.3s;
 }
 
 .nav a:hover {
-color:var(--gold);
+color:var(--goldlight);
 }
 
-.nav .nav-cta {
-padding:13px 20px;
-border:1px solid var(--gold);
-color:var(--gold);
+.nav .nav-btn {
+background:var(--goldlight);
+color:var(--black);
+padding:14px 20px;
 }
 
-.menu {
+.menu-btn {
 display:none;
-background:none;
-border:0;
 color:white;
-font-size:26px;
+font-size:25px;
+border:0;
+background:none;
 cursor:pointer;
 }
 
 /* HERO */
 
 .hero {
-min-height:680px;
-background:
-linear-gradient(90deg,rgba(15,17,14,.95) 0%,rgba(15,17,14,.75) 55%,rgba(15,17,14,.35) 100%),
-url("images/Living Room Furniture");
-background-size:cover;
-background-position:center;
-color:white;
+min-height:590px;
 display:flex;
 align-items:center;
-position:relative;
+color:white;
+background:
+linear-gradient(90deg,
+rgba(17,14,10,.94) 0%,
+rgba(17,14,10,.83) 38%,
+rgba(17,14,10,.25) 100%),
+url("luxury-hero.png");
+background-position:center;
+background-size:cover;
+background-repeat:no-repeat;
 }
 
 .hero-content {
+padding:85px 0;
 max-width:850px;
-padding:110px 0;
 }
 
 .hero .label {
-color:var(--gold2);
+color:var(--goldlight);
 }
 
 .hero h1 {
 font-family:Georgia,"Times New Roman",serif;
-font-size:76px;
+font-size:75px;
+line-height:1.08;
 font-weight:400;
-line-height:1.12;
-margin:30px 0;
+margin:28px 0;
 }
 
 .hero h1 em {
-color:var(--gold);
-font-style:normal;
+color:var(--goldlight);
+font-style:italic;
 }
 
 .hero p {
-max-width:650px;
-font-size:16px;
-color:#d0d0c8;
+font-size:15px;
 line-height:1.9;
-margin-bottom:38px;
+color:#e1d9cc;
+max-width:620px;
+margin-bottom:32px;
 }
 
 .hero-buttons {
 display:flex;
-gap:18px;
 flex-wrap:wrap;
+gap:15px;
 }
 
-.hero-footer {
-border-top:1px solid rgba(255,255,255,.2);
-margin-top:75px;
-padding-top:25px;
+.hero-bottom {
 display:flex;
-gap:45px;
+gap:35px;
 flex-wrap:wrap;
+margin-top:65px;
+padding-top:25px;
+border-top:1px solid rgba(255,255,255,.25);
 }
 
-.hero-footer span {
-font-size:9px;
-letter-spacing:2px;
-text-transform:uppercase;
-color:#c6c6bd;
+.hero-bottom div {
+font-size:11px;
+letter-spacing:1px;
+color:#e8dfcf;
+}
+
+.hero-bottom span {
+color:var(--goldlight);
+margin-right:8px;
 }
 
 /* INTRO */
@@ -279,7 +287,7 @@ background:var(--cream);
 .intro-grid {
 display:grid;
 grid-template-columns:1fr 1fr;
-gap:100px;
+gap:80px;
 align-items:center;
 }
 
@@ -291,36 +299,33 @@ margin:25px 0;
 margin-bottom:20px;
 }
 
-.intro-visual {
+.intro-panel {
 background:var(--black);
-padding:55px;
 color:white;
+padding:60px;
 position:relative;
 }
 
-.intro-visual:before {
+.intro-panel:after {
 content:"";
 position:absolute;
-top:15px;
-left:15px;
-right:15px;
-bottom:15px;
-border:1px solid rgba(197,164,107,.35);
+inset:18px;
+border:1px solid rgba(196,154,75,.4);
 pointer-events:none;
 }
 
-.intro-visual h3 {
+.intro-panel h3 {
 font-family:Georgia,"Times New Roman",serif;
-font-size:37px;
+font-size:38px;
 font-weight:400;
-color:var(--gold);
+color:var(--goldlight);
 margin:25px 0;
 }
 
-.intro-visual p {
-color:#d0cec5;
-font-size:14px;
+.intro-panel p {
+font-size:13px;
 line-height:1.9;
+color:#d5cfc4;
 }
 
 /* BUSINESS */
@@ -330,62 +335,55 @@ background:white;
 }
 
 .center-heading {
+max-width:780px;
+margin:0 auto 60px;
 text-align:center;
-max-width:750px;
-margin:0 auto 70px;
 }
 
 .center-heading h2 {
-margin:25px 0;
+margin:22px 0;
 }
 
 .business-grid {
 display:grid;
 grid-template-columns:1fr 1fr;
-gap:35px;
+gap:30px;
 }
 
 .business-card {
 background:var(--cream);
-padding:55px;
+padding:45px;
 border-bottom:3px solid var(--gold);
-transition:.4s;
+transition:.35s;
 }
 
 .business-card:hover {
-transform:translateY(-8px);
-box-shadow:0 25px 50px rgba(0,0,0,.08);
-}
-
-.business-card .number {
-font-size:10px;
-letter-spacing:3px;
-color:var(--gold);
+transform:translateY(-5px);
+box-shadow:0 20px 45px rgba(0,0,0,.08);
 }
 
 .business-card h3 {
 font-family:Georgia,"Times New Roman",serif;
-font-size:38px;
+font-size:35px;
 font-weight:400;
 margin:25px 0;
 }
 
 .business-card p {
-font-size:14px;
-line-height:1.9;
+font-size:13px;
 color:var(--gray);
+line-height:1.9;
 }
 
 .business-card ul {
 list-style:none;
-margin:30px 0;
+margin:25px 0;
 }
 
 .business-card li {
-padding:13px 0;
-border-bottom:1px solid var(--border);
 font-size:12px;
-letter-spacing:.5px;
+padding:12px 0;
+border-bottom:1px solid var(--border);
 }
 
 .business-card li:before {
@@ -404,59 +402,59 @@ color:white;
 color:white;
 }
 
-.collections .subtext {
-color:#b5b4ac;
+.collections .text {
+color:#c5c0b7;
 }
 
 .collection-grid {
 display:grid;
 grid-template-columns:repeat(3,1fr);
-gap:22px;
+gap:20px;
 }
 
 .collection-card {
 position:relative;
 overflow:hidden;
-background:#252720;
+background:#28231d;
 }
 
 .collection-card img {
 width:100%;
 height:320px;
 object-fit:cover;
-transition:transform .7s;
+transition:.6s;
 }
 
 .collection-card:hover img {
-transform:scale(1.06);
+transform:scale(1.07);
 }
 
-.collection-card .overlay {
+.collection-overlay {
 position:absolute;
 inset:0;
-background:linear-gradient(transparent 40%,rgba(0,0,0,.85));
 display:flex;
 align-items:flex-end;
-padding:30px;
+padding:28px;
+background:linear-gradient(transparent 35%,rgba(0,0,0,.85));
 }
 
-.collection-card h3 {
+.collection-overlay h3 {
 font-family:Georgia,"Times New Roman",serif;
 font-size:27px;
 font-weight:400;
 }
 
-.collection-card p {
+.collection-overlay p {
 font-size:10px;
+color:var(--goldlight);
 letter-spacing:2px;
-color:var(--gold2);
-margin-top:10px;
+margin-top:8px;
 text-transform:uppercase;
 }
 
 .collection-footer {
 text-align:center;
-margin-top:50px;
+margin-top:45px;
 }
 
 /* FINANCIAL */
@@ -468,12 +466,12 @@ background:var(--cream);
 .financial-grid {
 display:grid;
 grid-template-columns:1fr 1fr;
-gap:25px;
+gap:22px;
 }
 
 .financial-card {
-padding:40px;
 background:white;
+padding:38px;
 border:1px solid var(--border);
 transition:.3s;
 }
@@ -484,20 +482,20 @@ border-color:var(--gold);
 
 .financial-card .number {
 font-family:Georgia,"Times New Roman",serif;
-font-size:45px;
+font-size:42px;
 color:var(--gold);
 }
 
 .financial-card h3 {
-font-size:20px;
-font-weight:500;
+font-size:19px;
 margin:15px 0;
+font-weight:500;
 }
 
 .financial-card p {
 font-size:13px;
-color:var(--gray);
 line-height:1.9;
+color:var(--gray);
 }
 
 /* CORPORATE */
@@ -507,14 +505,14 @@ background:white;
 }
 
 .company-box {
-padding:45px;
+padding:40px;
 border:1px solid var(--border);
 margin-bottom:25px;
 }
 
 .company-box h3 {
 font-family:Georgia,"Times New Roman",serif;
-font-size:33px;
+font-size:32px;
 font-weight:400;
 margin-bottom:30px;
 }
@@ -522,25 +520,25 @@ margin-bottom:30px;
 .details-grid {
 display:grid;
 grid-template-columns:1fr 1fr;
-gap:18px;
+gap:15px;
 }
 
 .detail {
+padding:20px;
 background:var(--cream);
-padding:22px;
 border-left:2px solid var(--gold);
 overflow-wrap:anywhere;
 }
 
 .detail span {
 font-size:9px;
-letter-spacing:2px;
-text-transform:uppercase;
+letter-spacing:1.5px;
 color:var(--gray);
+text-transform:uppercase;
 }
 
 .detail p {
-font-size:14px;
+font-size:13px;
 font-weight:600;
 margin-top:8px;
 }
@@ -552,20 +550,19 @@ overflow-x:auto;
 table {
 width:100%;
 border-collapse:collapse;
-min-width:600px;
+min-width:550px;
 }
 
 th {
 background:var(--black);
-color:var(--gold);
-text-align:left;
+color:var(--goldlight);
 font-size:10px;
-letter-spacing:1px;
-padding:20px;
+text-align:left;
+padding:18px;
 }
 
 td {
-padding:20px;
+padding:18px;
 font-size:12px;
 border-bottom:1px solid var(--border);
 }
@@ -578,20 +575,20 @@ background:var(--cream);
 
 .leadership-grid {
 display:grid;
-grid-template-columns:.9fr 1.1fr;
-gap:90px;
+grid-template-columns:1fr 1fr;
+gap:75px;
 align-items:center;
 }
 
-.leader-photo {
-padding:15px;
+.leader-frame {
+padding:12px;
 background:white;
 border:1px solid var(--border);
 }
 
-.leader-photo img {
+.leader-frame img {
 width:100%;
-height:600px;
+height:580px;
 object-fit:cover;
 object-position:center;
 }
@@ -601,18 +598,18 @@ margin:25px 0;
 }
 
 .leadership .role {
-color:var(--gold);
 font-size:11px;
 letter-spacing:2px;
+color:var(--gold);
 text-transform:uppercase;
-margin-bottom:30px;
+margin-bottom:28px;
 }
 
 .leadership p {
-font-size:14px;
-color:var(--gray);
+font-size:13px;
 line-height:2;
-margin-bottom:22px;
+color:var(--gray);
+margin-bottom:20px;
 }
 
 /* PROCESS */
@@ -624,7 +621,7 @@ background:white;
 .process-grid {
 display:grid;
 grid-template-columns:repeat(4,1fr);
-gap:25px;
+gap:20px;
 }
 
 .process-card {
@@ -632,14 +629,14 @@ border-top:1px solid var(--gold);
 padding:30px 15px;
 }
 
-.process-card .step {
+.process-card .number {
 font-family:Georgia,"Times New Roman",serif;
-font-size:40px;
+font-size:42px;
 color:var(--gold);
 }
 
 .process-card h3 {
-font-size:18px;
+font-size:17px;
 margin:15px 0;
 }
 
@@ -660,43 +657,43 @@ color:white;
 color:white;
 }
 
-.contact .subtext {
-color:#aaa99f;
+.contact .text {
+color:#bbb4a8;
 }
 
 .contact-grid {
 display:grid;
 grid-template-columns:1fr 1fr;
-gap:40px;
+gap:30px;
 }
 
 .contact-info {
 padding:45px;
-border:1px solid rgba(197,164,107,.3);
+border:1px solid rgba(196,154,75,.3);
 }
 
 .contact-info h3 {
 font-family:Georgia,"Times New Roman",serif;
-font-size:35px;
+font-size:34px;
 font-weight:400;
-color:var(--gold);
+color:var(--goldlight);
 margin-bottom:30px;
 }
 
 .contact-info p {
 font-size:13px;
 line-height:2;
-color:#c6c5bd;
-margin-bottom:25px;
+color:#c9c3b8;
+margin-bottom:23px;
 }
 
 .contact-info a {
-color:var(--gold);
+color:var(--goldlight);
 }
 
 .contact-form {
-background:white;
 padding:40px;
+background:white;
 }
 
 .contact-form h3 {
@@ -708,16 +705,15 @@ margin-bottom:25px;
 }
 
 .contact-form input,
-.contact-form select,
-.contact-form textarea {
+.contact-form textarea,
+.contact-form select {
 width:100%;
-padding:16px;
-margin-bottom:17px;
-border:1px solid #dedbd2;
-background:#faf9f6;
+padding:15px;
+border:1px solid #ddd5c8;
+background:#faf8f3;
+margin-bottom:16px;
 font-family:inherit;
 font-size:12px;
-outline:none;
 }
 
 .contact-form textarea {
@@ -734,23 +730,23 @@ border:0;
 /* FOOTER */
 
 footer {
-background:#0d0f0c;
-color:#aaa99f;
-padding:65px 0 30px;
+background:#100d09;
+color:#b9b2a6;
+padding:60px 0 25px;
 }
 
 .footer-grid {
 display:grid;
-grid-template-columns:1.4fr 1fr 1fr;
-gap:50px;
-padding-bottom:45px;
-border-bottom:1px solid #30322c;
+grid-template-columns:1.5fr 1fr 1fr;
+gap:45px;
+padding-bottom:40px;
+border-bottom:1px solid #30291f;
 }
 
 .footer-logo img {
+height:60px;
 width:auto;
 max-width:180px;
-height:60px;
 object-fit:contain;
 margin-bottom:25px;
 }
@@ -758,26 +754,24 @@ margin-bottom:25px;
 .footer-logo p {
 font-size:12px;
 line-height:1.9;
-max-width:350px;
 }
 
 .footer-col h4 {
-color:var(--gold);
 font-size:10px;
-letter-spacing:3px;
-margin-bottom:25px;
-text-transform:uppercase;
+letter-spacing:2px;
+color:var(--goldlight);
+margin-bottom:22px;
 }
 
 .footer-col a {
 display:block;
 font-size:12px;
-margin:15px 0;
+margin:14px 0;
 transition:.3s;
 }
 
 .footer-col a:hover {
-color:var(--gold);
+color:var(--goldlight);
 }
 
 .footer-bottom {
@@ -789,40 +783,49 @@ padding-top:25px;
 font-size:10px;
 }
 
-/* MOBILE */
+/* ANIMATIONS */
 
-@media(max-width:1000px) {
-
-.nav {
-gap:15px;
+.fade-up {
+animation:fadeUp .9s ease both;
 }
 
+@keyframes fadeUp {
+from {
+opacity:0;
+transform:translateY(25px);
+}
+to {
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px) {
+.nav {
+gap:13px;
+}
 .nav a {
 font-size:9px;
 }
-
 .hero h1 {
 font-size:60px;
 }
-
 .intro-grid,
 .leadership-grid {
-gap:45px;
+gap:40px;
+}
 }
 
-}
-
-@media(max-width:780px) {
-
+@media(max-width:800px) {
 .navbar {
 min-height:75px;
 flex-wrap:wrap;
 }
-
-.menu {
+.menu-btn {
 display:block;
 }
-
 .nav {
 display:none;
 width:100%;
@@ -830,127 +833,97 @@ flex-direction:column;
 align-items:flex-start;
 padding:20px 0 30px;
 }
-
 .nav.active {
 display:flex;
 }
-
 .nav a {
 font-size:12px;
 }
-
 .hero {
-min-height:auto;
+min-height:500px;
 }
-
 .hero-content {
-padding:100px 0;
+padding:75px 0;
 }
-
 .hero h1 {
 font-size:48px;
 }
-
 .intro-grid,
 .business-grid,
 .leadership-grid,
 .contact-grid {
 grid-template-columns:1fr;
 }
-
 .collection-grid {
 grid-template-columns:1fr 1fr;
 }
-
 .financial-grid {
 grid-template-columns:1fr;
 }
-
 .process-grid {
 grid-template-columns:1fr 1fr;
 }
-
-.leader-photo img {
+.leader-frame img {
 height:auto;
-max-height:650px;
 }
-
 .footer-grid {
 grid-template-columns:1fr 1fr;
 }
-
 }
 
 @media(max-width:500px) {
-
 .container {
 width:92%;
 }
-
 .section {
-padding:75px 0;
+padding:70px 0;
 }
-
 .heading {
 font-size:37px;
 }
-
 .hero h1 {
 font-size:39px;
 }
-
 .hero p {
-font-size:14px;
+font-size:13px;
 }
-
-.hero-footer {
+.hero-bottom {
+gap:18px;
 flex-direction:column;
-gap:15px;
 }
-
-.intro-visual,
+.intro-panel,
 .business-card {
 padding:30px;
 }
-
 .business-card h3 {
-font-size:30px;
+font-size:29px;
 }
-
 .collection-grid,
 .process-grid {
 grid-template-columns:1fr;
 }
-
 .collection-card img {
 height:290px;
 }
-
 .details-grid {
 grid-template-columns:1fr;
 }
-
 .company-box {
 padding:25px;
 }
-
 .company-box h3 {
-font-size:27px;
+font-size:26px;
 }
-
 .contact-info,
 .contact-form {
-padding:28px;
+padding:25px;
 }
-
 .footer-grid {
 grid-template-columns:1fr;
 }
-
 .footer-bottom {
 flex-direction:column;
 }
-
 }
 
 </style>
@@ -962,14 +935,14 @@ flex-direction:column;
 <div class="container navbar">
 
 <a href="#home" class="brand">
-<img src="SURAJ%20Furniture%20Exports%20Logo.png" alt="Suraj Furniture Exports">
-<div class="brand-name">
-SURAj
-<span>Furniture Exports | Business Portfolio</span>
+<img src="SURAJ%20Furniture%20Exports%20Logo.png" alt="Suraj Furniture Exports Logo">
+<div class="brand-title">
+SURAJ
+<span>FURNITURE EXPORTS</span>
 </div>
 </a>
 
-<button class="menu" onclick="document.querySelector('.nav').classList.toggle('active')">☰</button>
+<button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.nav').classList.toggle('active')">☰</button>
 
 <nav class="nav">
 <a href="#home">HOME</a>
@@ -977,19 +950,18 @@ SURAj
 <a href="#business">BUSINESSES</a>
 <a href="#collections">COLLECTIONS</a>
 <a href="#financial">CONSULTING</a>
-<a href="#corporate">CORPORATE</a>
+<a href="#corporate">COMPANY</a>
 <a href="#leadership">LEADERSHIP</a>
-<a href="#contact" class="nav-cta">ENQUIRE</a>
+<a href="#contact" class="nav-btn">ENQUIRE NOW</a>
 </nav>
 
 </div>
 </header>
 
 <section class="hero" id="home">
+<div class="container hero-content fade-up">
 
-<div class="container hero-content">
-
-<div class="label">Entrepreneurship | International Business | Consulting</div>
+<div class="label">Business | Manufacturing | Consulting</div>
 
 <h1>
 A World of<br>
@@ -997,131 +969,112 @@ Business & <em>Distinction</em>
 </h1>
 
 <p>
-An independent business portfolio bringing together
-premium furniture manufacturing, international exports
-and financial consulting through professional management,
-quality and lasting relationships.
+Furniture manufacturing, international exports
+and financial consulting with a focus on quality,
+relationships and long-term value creation.
 </p>
 
 <div class="hero-buttons">
-<a href="#business" class="btn btn-gold">Explore Our Businesses</a>
-<a href="#leadership" class="btn btn-outline">Meet Our Leadership</a>
+<a href="#business" class="btn btn-gold">Explore Our Businesses →</a>
+<a href="#leadership" class="btn btn-outline">Meet The Director</a>
 </div>
 
-<div class="hero-footer">
-<span>Premium Furniture</span>
-<span>International Trade</span>
-<span>Financial Consulting</span>
+<div class="hero-bottom">
+<div><span>✦</span> Premium Furniture</div>
+<div><span>✦</span> Financial Consulting</div>
+<div><span>✦</span> International Trade</div>
 </div>
 
 </div>
 </section>
 
 <section class="section intro" id="about">
-
 <div class="container intro-grid">
 
 <div>
 <div class="label">Our Philosophy</div>
+<h2 class="heading">Building Businesses With Purpose and Distinction</h2>
 
-<h2 class="heading">
-Creating Value Through Quality and Vision
-</h2>
-
-<p class="subtext">
+<p class="text">
 Anita Chauhan is an entrepreneur and business professional
 associated with furniture manufacturing, international
 exports and financial consulting.
 </p>
 
-<p class="subtext">
-Her professional activities combine business development,
-operational coordination, client relationships and
-commercial consulting with a focus on sustainable growth.
+<p class="text">
+Her professional focus includes business development,
+operational coordination, commercial relationships
+and long-term business growth.
 </p>
 
-<p class="subtext">
-The vision is to build dependable business relationships
-and deliver quality, professionalism and long-term value.
+<p class="text">
+Through Suraj Furniture Exports and Newborn Consulting
+Private Limited, the focus remains on quality,
+professionalism, service delivery and sustainable growth.
 </p>
 
 <a href="#business" class="btn btn-dark">Discover Our Businesses</a>
 </div>
 
-<div class="intro-visual">
-
-<div class="label">The Business Philosophy</div>
-
+<div class="intro-panel">
+<div class="label">Our Business Philosophy</div>
 <h3>Excellence Is Not a Detail. It Is the Standard.</h3>
-
 <p>
-Thoughtful execution, dependable relationships and
-professional accountability form the foundation
+Thoughtful execution, dependable relationships
+and professional accountability form the foundation
 of meaningful business growth.
 </p>
-
 <p>
 Our focus is on understanding requirements,
 delivering value and building lasting partnerships.
 </p>
-
 </div>
 
 </div>
 </section>
 
 <section class="section business" id="business">
-
 <div class="container">
 
 <div class="center-heading">
 <div class="label">Our Business Portfolio</div>
 <h2 class="heading">Two Businesses. One Vision.</h2>
-<p class="subtext">
-Independent business activities connected by
-a shared commitment to professionalism,
-quality and long-term growth.
+<p class="text">
+Independent business activities connected by a shared
+commitment to quality, professionalism and long-term growth.
 </p>
 </div>
 
 <div class="business-grid">
 
 <div class="business-card">
-
-<div class="number">01 / MANUFACTURING & EXPORTS</div>
-
+<div class="label">01 / Manufacturing & Exports</div>
 <h3>Suraj Furniture Exports</h3>
-
 <p>
-A furniture manufacturing and export business
-based in New Delhi, serving wholesale and
-commercial requirements.
+Furniture manufacturing and export business based
+in New Delhi, serving wholesale and commercial buyers.
 </p>
 
 <ul>
-<li>Premium Residential Furniture</li>
+<li>Residential Furniture</li>
 <li>Dining & Bedroom Collections</li>
 <li>Living & Storage Furniture</li>
 <li>Commercial & Office Furniture</li>
-<li>Custom Manufacturing Requirements</li>
-<li>Bulk Wholesale Supply</li>
+<li>Custom Manufacturing</li>
+<li>Wholesale Supply</li>
 <li>Export Coordination & Packaging</li>
 </ul>
 
-<a href="#collections" class="btn btn-dark">Explore Collections</a>
-
+<a href="collections.html" class="btn btn-dark">Explore Collections →</a>
 </div>
 
 <div class="business-card">
-
-<div class="number">02 / FINANCIAL CONSULTING</div>
-
+<div class="label">02 / Financial Consulting</div>
 <h3>Newborn Consulting Private Limited</h3>
-
 <p>
-A registered private limited company incorporated
-in Kolkata, India, associated with financial
-consulting and commercial business activities.
+Registered private limited company incorporated
+in Kolkata, India, associated with financial consulting
+and commercial business activities.
 </p>
 
 <ul>
@@ -1134,8 +1087,7 @@ consulting and commercial business activities.
 <li>Commercial Business Support</li>
 </ul>
 
-<a href="#financial" class="btn btn-dark">Discover Consulting</a>
-
+<a href="#financial" class="btn btn-dark">Explore Consulting →</a>
 </div>
 
 </div>
@@ -1143,13 +1095,12 @@ consulting and commercial business activities.
 </section>
 
 <section class="section collections" id="collections">
-
 <div class="container">
 
 <div class="center-heading">
 <div class="label">Suraj Furniture Exports</div>
 <h2 class="heading">Designed for Distinctive Living</h2>
-<p class="subtext">
+<p class="text">
 Furniture collections for modern homes,
 commercial environments and international buyers.
 </p>
@@ -1158,8 +1109,8 @@ commercial environments and international buyers.
 <div class="collection-grid">
 
 <a href="collections.html" class="collection-card">
-<img src="dining-furniture.jpg" alt="Dining furniture">
-<div class="overlay">
+<img src="dining-furniture.jpg" alt="Dining Furniture">
+<div class="collection-overlay">
 <div>
 <h3>Dining Furniture</h3>
 <p>Timeless Design</p>
@@ -1168,8 +1119,8 @@ commercial environments and international buyers.
 </a>
 
 <a href="collections.html" class="collection-card">
-<img src="bedroom-furniture.jpg" alt="Bedroom furniture">
-<div class="overlay">
+<img src="bedroom-furniture.jpg" alt="Bedroom Furniture">
+<div class="collection-overlay">
 <div>
 <h3>Bedroom Collections</h3>
 <p>Comfort & Elegance</p>
@@ -1178,8 +1129,8 @@ commercial environments and international buyers.
 </a>
 
 <a href="collections.html" class="collection-card">
-<img src="cabinets-storage.jpg" alt="Cabinets and storage">
-<div class="overlay">
+<img src="cabinets-storage.jpg" alt="Cabinets and Storage">
+<div class="collection-overlay">
 <div>
 <h3>Cabinets & Storage</h3>
 <p>Functional Luxury</p>
@@ -1188,8 +1139,8 @@ commercial environments and international buyers.
 </a>
 
 <a href="collections.html" class="collection-card">
-<img src="office-furniture.jpg" alt="Office furniture">
-<div class="overlay">
+<img src="office-furniture.jpg" alt="Office Furniture">
+<div class="collection-overlay">
 <div>
 <h3>Office Furniture</h3>
 <p>Professional Spaces</p>
@@ -1198,8 +1149,8 @@ commercial environments and international buyers.
 </a>
 
 <a href="collections.html" class="collection-card">
-<img src="custom-furniture.jpg" alt="Custom furniture">
-<div class="overlay">
+<img src="custom-furniture.jpg" alt="Custom Furniture">
+<div class="collection-overlay">
 <div>
 <h3>Custom Furniture</h3>
 <p>Made to Requirements</p>
@@ -1208,8 +1159,8 @@ commercial environments and international buyers.
 </a>
 
 <a href="collections.html" class="collection-card">
-<img src="production-assembly.jpg" alt="Furniture manufacturing">
-<div class="overlay">
+<img src="production-assembly.jpg" alt="Furniture Manufacturing">
+<div class="collection-overlay">
 <div>
 <h3>Manufacturing</h3>
 <p>Quality & Execution</p>
@@ -1220,23 +1171,21 @@ commercial environments and international buyers.
 </div>
 
 <div class="collection-footer">
-<a href="collections.html" class="btn btn-gold">View Complete Collections</a>
+<a href="collections.html" class="btn btn-gold">View Complete Collections →</a>
 </div>
 
 </div>
 </section>
 
 <section class="section financial" id="financial">
-
 <div class="container">
 
 <div class="center-heading">
 <div class="label">Newborn Consulting Private Limited</div>
 <h2 class="heading">Financial Consulting & Advisory</h2>
-<p class="subtext">
-Professional consulting activities focused on
-financial planning, commercial requirements
-and long-term client objectives.
+<p class="text">
+Professional consulting activities focused on financial
+planning, business requirements and long-term objectives.
 </p>
 </div>
 
@@ -1246,9 +1195,8 @@ and long-term client objectives.
 <div class="number">01</div>
 <h3>Financial Consulting</h3>
 <p>
-Financial planning and consulting support
-focused on financial objectives, business
-requirements and informed decision-making.
+Financial planning and consulting support focused
+on business requirements and informed decision-making.
 </p>
 </div>
 
@@ -1256,9 +1204,8 @@ requirements and informed decision-making.
 <div class="number">02</div>
 <h3>Wealth Management</h3>
 <p>
-Wealth planning and financial guidance
-focused on long-term client goals and
-responsible financial management.
+Wealth planning and financial guidance focused
+on long-term client goals and financial management.
 </p>
 </div>
 
@@ -1266,9 +1213,8 @@ responsible financial management.
 <div class="number">03</div>
 <h3>Investment-Related Consulting</h3>
 <p>
-Market understanding and financial analysis
-to support informed investment-related
-decisions and planning.
+Financial analysis and market understanding
+to support informed investment-related decisions.
 </p>
 </div>
 
@@ -1276,36 +1222,31 @@ decisions and planning.
 <div class="number">04</div>
 <h3>Business Advisory</h3>
 <p>
-Commercial planning, operational
-considerations and professional consulting
-support for business objectives.
+Commercial planning, operational considerations
+and consulting support for business objectives.
 </p>
 </div>
 
 </div>
 
-<p class="subtext" style="text-align:center;margin-top:35px;font-size:11px;">
-All services are subject to applicable laws,
-regulations and relevant authorizations.
+<p class="text" style="text-align:center;margin-top:30px;font-size:11px;">
+Services are subject to applicable laws, regulations
+and relevant authorizations.
 </p>
 
 </div>
 </section>
 
 <section class="section corporate" id="corporate">
-
 <div class="container">
 
 <div class="center-heading">
 <div class="label">Corporate Profile</div>
 <h2 class="heading">Newborn Consulting Private Limited</h2>
-<p class="subtext">
-Corporate information and registration details.
-</p>
+<p class="text">Company information and registration details</p>
 </div>
 
 <div class="company-box">
-
 <h3>Company Information</h3>
 
 <div class="details-grid">
@@ -1384,11 +1325,9 @@ Corporate information and registration details.
 </div>
 
 <div class="company-box">
-
 <h3>Board of Directors</h3>
 
 <div class="table-wrap">
-
 <table>
 <thead>
 <tr>
@@ -1415,12 +1354,10 @@ Corporate information and registration details.
 </tr>
 </tbody>
 </table>
-
 </div>
 </div>
 
 <div class="company-box">
-
 <h3>Corporate Filing Information</h3>
 
 <div class="details-grid">
@@ -1441,37 +1378,31 @@ Corporate information and registration details.
 </div>
 
 <div class="detail">
-<span>Company Classification</span>
+<span>Corporate Classification</span>
 <p>Private Limited Company</p>
 </div>
 
 </div>
 
-<p class="subtext" style="margin-top:25px;font-size:11px;">
-Information reproduced from the company details
-provided. Current filings and corporate status
-should be independently verified.
+<p class="text" style="margin-top:25px;font-size:11px;">
+Corporate details are presented based on information supplied
+and should be independently verified against current MCA filings.
 </p>
-
 </div>
 
 </div>
 </section>
 
 <section class="section leadership" id="leadership">
-
 <div class="container leadership-grid">
 
-<div class="leader-photo">
-<img src="anita-chauhan.jpg" alt="Anita Chauhan, Business Director">
+<div class="leader-frame">
+<img src="anita-chauhan.jpg" alt="Anita Chauhan, Entrepreneur and Business Director">
 </div>
 
 <div>
-
 <div class="label">Leadership & Vision</div>
-
 <h2 class="heading">Anita Chauhan</h2>
-
 <div class="role">Entrepreneur | Business Director</div>
 
 <p>
@@ -1481,35 +1412,31 @@ relationships and financial consulting.
 </p>
 
 <p>
-Her professional focus includes business
-development, operational coordination,
-international trade and long-term client
-relationships.
+Her professional focus includes business development,
+operational coordination, international trade and
+long-term client relationships.
 </p>
 
 <p>
-Through Suraj Furniture Exports and financial
-consulting activities, she continues to work
-towards sustainable business growth,
-professional service delivery and lasting
-commercial partnerships.
+Through Suraj Furniture Exports and financial consulting
+activities, she continues to work towards sustainable
+business growth, professional service delivery
+and lasting commercial partnerships.
 </p>
 
-<a href="director.html" class="btn btn-dark">Leadership Profile</a>
-
+<a href="director.html" class="btn btn-dark">Leadership Profile →</a>
 </div>
 
 </div>
 </section>
 
 <section class="section process">
-
 <div class="container">
 
 <div class="center-heading">
 <div class="label">Our Business Approach</div>
 <h2 class="heading">A Standard of Excellence</h2>
-<p class="subtext">
+<p class="text">
 From understanding requirements to delivering
 professional service and building relationships.
 </p>
@@ -1518,51 +1445,48 @@ professional service and building relationships.
 <div class="process-grid">
 
 <div class="process-card">
-<div class="step">01</div>
+<div class="number">01</div>
 <h3>Understand</h3>
 <p>Client requirements, objectives and expectations.</p>
 </div>
 
 <div class="process-card">
-<div class="step">02</div>
+<div class="number">02</div>
 <h3>Specify</h3>
 <p>Product details, service scope and commercial needs.</p>
 </div>
 
 <div class="process-card">
-<div class="step">03</div>
+<div class="number">03</div>
 <h3>Execute</h3>
 <p>Manufacturing, coordination and professional delivery.</p>
 </div>
 
 <div class="process-card">
-<div class="step">04</div>
+<div class="number">04</div>
 <h3>Build Relationships</h3>
 <p>Trust, communication and long-term partnerships.</p>
 </div>
 
 </div>
-
 </div>
 </section>
 
 <section class="section contact" id="contact">
-
 <div class="container">
 
 <div class="center-heading">
 <div class="label">Private Business Enquiries</div>
 <h2 class="heading">Let's Create Something Exceptional</h2>
-<p class="subtext">
-For furniture wholesale, manufacturing,
-export partnerships and financial consulting.
+<p class="text">
+Furniture wholesale, manufacturing, export partnerships
+and financial consulting enquiries.
 </p>
 </div>
 
 <div class="contact-grid">
 
 <div class="contact-info">
-
 <h3>Business Connections</h3>
 
 <p>
@@ -1583,9 +1507,7 @@ U74999WB2021PTC246989
 
 <p>
 <strong>Email</strong><br>
-<a href="mailto:anitanewborn12@gmail.com">
-anitanewborn12@gmail.com
-</a>
+<a href="mailto:anitanewborn12@gmail.com">anitanewborn12@gmail.com</a>
 </p>
 
 <p>
@@ -1596,7 +1518,6 @@ Financial Consulting | Business Advisory
 </div>
 
 <div class="contact-form">
-
 <h3>Business Enquiry</h3>
 
 <form action="mailto:anitanewborn12@gmail.com" method="post" enctype="text/plain">
@@ -1620,10 +1541,9 @@ Financial Consulting | Business Advisory
 
 <textarea name="Message" placeholder="Your Business Requirements" required></textarea>
 
-<button type="submit" class="btn btn-gold">Send Enquiry</button>
+<button type="submit" class="btn btn-gold">Send Enquiry →</button>
 
 </form>
-
 </div>
 
 </div>
@@ -1631,7 +1551,6 @@ Financial Consulting | Business Advisory
 </section>
 
 <footer>
-
 <div class="container">
 
 <div class="footer-grid">
